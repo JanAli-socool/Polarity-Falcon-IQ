@@ -1,25 +1,25 @@
 {
   "canonical_source": "/home/runner/work/Polarity-Falcon-IQ/Polarity-Falcon-IQ/data/stage2/state/records.jsonl",
-  "created_at": "2026-12-16T22:26:20Z",
+  "created_at": "2026-12-17T06:08:05Z",
   "firm_count": 325,
   "qualifying_email_count": 220,
   "readiness_failures": [],
-  "record_count": 1221,
-  "release_id": "REL_4C7818F555A4BC0A",
+  "record_count": 1219,
+  "release_id": "REL_E26B4C835F34A408",
   "release_ready": true,
   "representations": {
     "csv": {
       "path": "/home/runner/work/Polarity-Falcon-IQ/Polarity-Falcon-IQ/data/final/family_office_contacts.csv",
-      "sha256": "69959865d6bc2e4468e4570d30287c77959609116859eb1f3430803e39df4a6e"
+      "sha256": "691528d58dd89d1aebc397c90ea833b638d731cbe687c2cfa3f9872e558a4f31"
     },
     "jsonl": {
       "path": "/home/runner/work/Polarity-Falcon-IQ/Polarity-Falcon-IQ/data/final/family_office_contacts.jsonl",
-      "sha256": "bae6ab0512266978ef380ff548c3f4cbfa0cf3eb51956b7bc3c297a5322094c8"
+      "sha256": "c8827610447ee5353ea12a896a2567cbd93d252bd759242afce48bb9e01d9406"
     }
   },
   "schema_version": "2.0",
   "source_mix": {
-    "news_or_press": 92,
+    "news_or_press": 90,
     "other_public_source": 81,
     "search_discovery": 1048
   }
