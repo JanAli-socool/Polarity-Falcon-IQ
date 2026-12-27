@@ -1,0 +1,32 @@
+{
+  "cycle_id": "cycle-52149686019-1",
+  "details": {
+    "candidates_processed": 84,
+    "candidates_total": 5599,
+    "qualifying_emails": 225,
+    "records": 1118,
+    "release_id": "REL_E56D58B118E18F68",
+    "release_ready": true
+  },
+  "elapsed_ms": 3705986,
+  "event_count": 1703,
+  "finished_at": "2026-12-27T19:09:06Z",
+  "metrics": {
+    "external_cost_usd": 0.0,
+    "http_attempts": 264,
+    "http_failed": 16,
+    "http_succeeded": 240,
+    "model_calls": 0,
+    "records_added": 5,
+    "records_after": 1118,
+    "records_before": 1113,
+    "records_quarantined": 32,
+    "retries": 8
+  },
+  "raw_log": "stage2/operating_logs/cycle-52149686019-1.jsonl",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T18:07:20Z",
+  "status": "target_reached",
+  "summary_sha256": "ed13d173723889c604f6c60c41fc663c04b1481bc59582da8ccd2faaba565d2b",
+  "trigger": "schedule"
+}
