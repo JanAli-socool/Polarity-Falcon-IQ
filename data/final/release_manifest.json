@@ -1,20 +1,20 @@
 {
   "canonical_source": "/home/runner/work/Polarity-Falcon-IQ/Polarity-Falcon-IQ/data/stage2/state/records.jsonl",
-  "created_at": "2026-12-31T06:38:10Z",
+  "created_at": "2026-12-31T19:58:52Z",
   "firm_count": 301,
   "qualifying_email_count": 223,
   "readiness_failures": [],
   "record_count": 1111,
-  "release_id": "REL_CA463006DC2AB137",
+  "release_id": "REL_97DFA97CAE5A3AC8",
   "release_ready": true,
   "representations": {
     "csv": {
       "path": "/home/runner/work/Polarity-Falcon-IQ/Polarity-Falcon-IQ/data/final/family_office_contacts.csv",
-      "sha256": "d1894e079e7c44285ea2ef792c46b39be78f28d4e6eb64d98e99286d145d66fb"
+      "sha256": "f0050ddd21898008712ffab49909dda879c4c8ab3d8023e65fb9c9f35283edb2"
     },
     "jsonl": {
       "path": "/home/runner/work/Polarity-Falcon-IQ/Polarity-Falcon-IQ/data/final/family_office_contacts.jsonl",
-      "sha256": "5d5cc62c54b5eda5f9f01c9714859a860ea49ff41846047ac48ca891b76b4ecb"
+      "sha256": "a75db15ec80faf50da66ffc92552eb94824c5d101f7cf3b89a5a1fee22b9d07c"
     }
   },
   "schema_version": "2.0",
